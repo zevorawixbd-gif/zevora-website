@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover skincare, home decor, jewellery and gifts at ZEVORA.">
+  <title>ZEVORA | Thoughtful Finds for Everyday Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little something lovely for your everyday ✦</div>
+  <header class="site-header">
+    <a class="logo" href="#">ZEVORA<span>.</span></a>
+    <nav><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">Our story</a></nav>
+    <button class="cart-button" id="open-cart">Bag <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ZEVORA EDIT</p>
+        <h1>Little things.<br><em>Lovely living.</em></h1>
+        <p>Thoughtful finds for your home, your routine and every little moment worth celebrating.</p>
+        <a class="primary-button" href="#shop">Explore the collection</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Warm neutral lifestyle arrangement"></div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="section-heading"><p class="eyebrow">FIND YOUR FAVOURITE</p><h2>Shop by category</h2></div>
+      <div class="category-grid">
+        <a class="category-card skincare" href="#shop" data-filter="Skincare"><span>01</span><h3>Skincare</h3></a>
+        <a class="category-card decor" href="#shop" data-filter="Home Decor"><span>02</span><h3>Home Décor</h3></a>
+        <a class="category-card jewellery" href="#shop" data-filter="Jewellery"><span>03</span><h3>Jewellery</h3></a>
+        <a class="category-card gifts" href="#shop" data-filter="Gifts"><span>04</span><h3>Gifts</h3></a>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-heading shop-heading"><div><p class="eyebrow">A FEW GOOD THINGS</p><h2>Made to be loved</h2></div>
+        <div class="shop-controls"><input id="search" type="search" placeholder="Search products..." aria-label="Search products"><select id="category-filter" aria-label="Filter category"><option value="All">All categories</option><option>Skincare</option><option>Home Decor</option><option>Jewellery</option><option>Gifts</option></select></div>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="about" id="about"><p class="eyebrow">A NOTE FROM ZEVORA</p><h2>Everyday essentials,<br><em>with a little extra charm.</em></h2><p>We're bringing together small joys for your space, your self-care and your style.</p></section>
+  </main>
+
+  <footer><a class="logo" href="#">ZEVORA<span>.</span></a><p>Thoughtful finds for everyday living.</p><small>© <span id="year"></span> ZEVORA. All rights reserved.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping bag">
+    <div class="cart-header"><h2>Your bag</h2><button id="close-cart" aria-label="Close bag">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty">Your bag is waiting for something lovely.</p></div>
+    <div class="cart-bottom"><div class="total"><span>Subtotal</span><strong id="cart-total">৳0</strong></div><button class="primary-button full" id="checkout-button">Continue to order</button><p class="fine-print">Orders are confirmed through WhatsApp.</p></div>
+  </aside>
+
+  <dialog id="checkout-dialog">
+    <form id="checkout-form">
+      <button type="button" class="dialog-close" id="close-checkout" aria-label="Close">×</button>
+      <p class="eyebrow">ALMOST YOURS</p><h2>Delivery details</h2>
+      <label>Your name<input name="name" required maxlength="80" placeholder="Full name"></label>
+      <label>Phone number<input name="phone" required type="tel" placeholder="01XXXXXXXXX"></label>
+      <label>Delivery address<textarea name="address" required rows="3" placeholder="House, road, area, city"></textarea></label>
+      <label>Order note (optional)<textarea name="note" rows="2" placeholder="Anything we should know?"></textarea></label>
+      <button class="primary-button full" type="submit">Send order via WhatsApp</button>
+      <p class="fine-print">Cash on delivery can be confirmed with the store.</p>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
